@@ -1,0 +1,127 @@
+.panel-revisor h2 {
+  color: #A6192E;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Tabla de solicitudes */
+.panel-revisor table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.panel-revisor th,
+.panel-revisor td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.panel-revisor th {
+  background-color: #A6192E;
+  color: white;
+}
+
+.panel-revisor tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.panel-revisor tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Botones de acciones */
+.panel-revisor button {
+  padding: 8px 14px;
+  margin: 4px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.panel-revisor button:hover {
+  transform: scale(1.05);
+}
+
+.panel-revisor button:first-child {
+  background-color: #A6192E;
+  color: white;
+}
+
+.panel-revisor button:nth-child(2) {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.panel-revisor button:nth-child(3) {
+  background-color: #ccc;
+  color: black;
+}
+
+/* Modal de revisión */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  width: 600px;
+  max-width: 95%;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translate(-50%, -45%); }
+  to { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+.modal h3 {
+  margin-top: 0;
+  color: #A6192E;
+  text-align: center;
+}
+
+.modal p {
+  margin: 8px 0;
+}
+
+.modal ul {
+  list-style: none;
+  padding: 0;
+}
+
+.modal ul li {
+  background: #f9f9f9;
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.modal textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+.modal .acciones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.modal .acciones button {
+  flex: 1;
+}

@@ -1,0 +1,85 @@
+.form-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h2 {
+  color: #A6192E;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+/* Etiquetas */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #1C1C1C;
+}
+
+/* Inputs, selects y textarea */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto al enfocar */
+input:focus, select:focus, textarea:focus {
+  border-color: #A6192E;
+  box-shadow: 0 0 5px rgba(166, 25, 46, 0.4);
+  outline: none;
+}
+
+/* Botón */
+button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  background-color: #A6192E;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #8E1628;
+  transform: scale(1.02);
+}
+
+/* Mensajes de error */
+.error {
+  color: #d8000c;
+  background-color: #ffd2d2;
+  border: 1px solid #d8000c;
+  padding: 6px;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Mensaje de éxito */
+#mensajeExito {
+  margin-top: 20px;
+  color: #4F8A10;
+  background-color: #DFF2BF;
+  border: 1px solid #4F8A10;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+}

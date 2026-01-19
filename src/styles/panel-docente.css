@@ -1,0 +1,168 @@
+header {
+  background-color: #A6192E;
+  color: white;
+}
+
+.header-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.logo-header {
+  background-color: white;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+  max-height: 60px;
+  margin-left: 20px;
+}
+
+.table-button {
+  padding: 6px 10px;
+  margin: 0 4px;
+  font-size: 14px;
+  background-color: #A6192E;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.table-button:hover {
+  background-color: #8E1628;
+}
+
+.header-content {
+  text-align: center;
+  flex-grow: 1;
+}
+
+header h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #8E1628;
+}
+
+main {
+  padding: 30px;
+}
+
+h2 {
+  color: #333;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+th {
+  background-color: #eee;
+}
+
+/* Fondo semitransparente detrás del modal */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  width: 500px;
+  max-width: 90%;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translate(-50%, -45%); }
+  to { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+/* Fondo oscuro detrás del modal */
+.modal::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  /*background: rgba(0,0,0,0.5);*/
+  z-index: -1;
+}
+
+/* Títulos dentro del modal */
+.modal h3 {
+  margin-top: 0;
+  color: #A6192E;
+  text-align: center;
+}
+
+/* Inputs y selects dentro del modal */
+.modal input,
+.modal select,
+.modal textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Botones dentro del modal */
+.modal button {
+  padding: 10px 15px;
+  margin: 5px;
+  background-color: #A6192E;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.modal button:hover {
+  background-color: #8E1628;
+  transform: scale(1.05);
+}
+
+/* Contenedor de acciones en edición */
+.edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
